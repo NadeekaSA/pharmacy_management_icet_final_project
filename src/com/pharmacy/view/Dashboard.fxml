@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.pharmacy.controller.DashboardController" spacing="20">
+    
+    <Label text="Dashboard" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    
+    <!-- KPI Cards -->
+    <HBox spacing="20">
+        <VBox styleClass="card" prefWidth="200">
+            <Label text="Low Stock Items" styleClass="card-title"/>
+            <Label fx:id="lowStockLabel" text="0" styleClass="card-value"/>
+        </VBox>
+        
+        <VBox styleClass="card" prefWidth="200">
+             <Label text="Expiring Soon" styleClass="card-title"/>
+             <Label fx:id="expiringLabel" text="0" styleClass="card-value"/>
+        </VBox>
+        
+        <VBox styleClass="card" prefWidth="200">
+             <Label text="Total Medicines" styleClass="card-title"/>
+             <Label fx:id="totalMedicinesLabel" text="0" styleClass="card-value"/>
+        </VBox>
+    </HBox>
+    
+    <Label text="Alerts" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-padding: 10 0 0 0;"/>
+    
+    <TableView fx:id="alertTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colName" text="Medicine Name" prefWidth="200"/>
+            <TableColumn fx:id="colQuantity" text="Quantity" prefWidth="100"/>
+            <TableColumn fx:id="colExpiry" text="Expiry Date" prefWidth="150"/>
+            <TableColumn fx:id="colStatus" text="Status" prefWidth="150"/>
+        </columns>
+    </TableView>
+
+</VBox>

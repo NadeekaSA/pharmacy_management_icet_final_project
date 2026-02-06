@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.pharmacy.controller.ReportsController" spacing="20">
+    <Label text="Reports" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    
+    <HBox spacing="20" alignment="CENTER_LEFT">
+        <Button text="Generate Sales Report" onAction="#handleSalesReport" styleClass="action-button" style="-fx-font-size: 14px; -fx-padding: 10 20;"/>
+        <Button text="Generate Inventory Report" onAction="#handleInventoryReport" styleClass="action-button" style="-fx-font-size: 14px; -fx-padding: 10 20;"/>
+    </HBox>
+</VBox>

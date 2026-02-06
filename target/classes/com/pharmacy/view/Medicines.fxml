@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.pharmacy.controller.MedicinesController" spacing="20">
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Medicine Inventory" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+        <TextField fx:id="searchField" promptText="Search Medicines..." prefWidth="300"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Add New Medicine" onAction="#showAddPopup" styleClass="action-button"/>
+        <Button text="Delete Selected" onAction="#deleteSelected" styleClass="delete-button"/>
+    </HBox>
+    
+    <TableView fx:id="medicineTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colName" text="Name" prefWidth="150"/>
+            <TableColumn fx:id="colBrand" text="Brand" prefWidth="150"/>
+            <TableColumn fx:id="colCategory" text="Category" prefWidth="100"/>
+            <TableColumn fx:id="colQty" text="Quantity" prefWidth="80"/>
+            <TableColumn fx:id="colPrice" text="Price" prefWidth="80"/>
+            <TableColumn fx:id="colExpiry" text="Expiry Date" prefWidth="100"/>
+            <TableColumn fx:id="colSupplier" text="Supplier" prefWidth="150"/>
+        </columns>
+    </TableView>
+</VBox>
